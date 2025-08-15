@@ -41,5 +41,10 @@ namespace Practico1
         {
 
         }
+
+        private void BGuardar_Click(object sender, EventArgs e)
+        {
+            textBox3.Clear();
+        }
     }
 }

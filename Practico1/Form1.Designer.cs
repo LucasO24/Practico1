@@ -28,8 +28,8 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.BEliminar = new System.Windows.Forms.Button();
             this.BGuardar = new System.Windows.Forms.Button();
+            this.BEliminar = new System.Windows.Forms.Button();
             this.LApellido = new System.Windows.Forms.Label();
             this.LNombre = new System.Windows.Forms.Label();
             this.textBox1 = new System.Windows.Forms.TextBox();
@@ -37,26 +37,27 @@
             this.textBox3 = new System.Windows.Forms.TextBox();
             this.SuspendLayout();
             // 
-            // BEliminar
-            // 
-            this.BEliminar.AccessibleName = "BGuardar";
-            this.BEliminar.Location = new System.Drawing.Point(52, 133);
-            this.BEliminar.Name = "BEliminar";
-            this.BEliminar.Size = new System.Drawing.Size(75, 23);
-            this.BEliminar.TabIndex = 0;
-            this.BEliminar.Text = "Guardar";
-            this.BEliminar.UseVisualStyleBackColor = true;
-            this.BEliminar.Click += new System.EventHandler(this.button1_Click);
-            // 
             // BGuardar
             // 
-            this.BGuardar.AccessibleName = "BEliminar";
-            this.BGuardar.Location = new System.Drawing.Point(163, 133);
+            this.BGuardar.AccessibleName = "BGuardar";
+            this.BGuardar.Location = new System.Drawing.Point(52, 133);
             this.BGuardar.Name = "BGuardar";
             this.BGuardar.Size = new System.Drawing.Size(75, 23);
-            this.BGuardar.TabIndex = 1;
-            this.BGuardar.Text = "Eliminar";
+            this.BGuardar.TabIndex = 0;
+            this.BGuardar.Text = "Guardar";
             this.BGuardar.UseVisualStyleBackColor = true;
+            this.BGuardar.Click += new System.EventHandler(this.button1_Click);
+            // 
+            // BEliminar
+            // 
+            this.BEliminar.AccessibleName = "BEliminar";
+            this.BEliminar.Location = new System.Drawing.Point(163, 133);
+            this.BEliminar.Name = "BEliminar";
+            this.BEliminar.Size = new System.Drawing.Size(75, 23);
+            this.BEliminar.TabIndex = 1;
+            this.BEliminar.Text = "Eliminar";
+            this.BEliminar.UseVisualStyleBackColor = true;
+            this.BEliminar.Click += new System.EventHandler(this.BGuardar_Click);
             // 
             // LApellido
             // 
@@ -113,8 +114,8 @@
             this.Controls.Add(this.textBox1);
             this.Controls.Add(this.LNombre);
             this.Controls.Add(this.LApellido);
-            this.Controls.Add(this.BGuardar);
             this.Controls.Add(this.BEliminar);
+            this.Controls.Add(this.BGuardar);
             this.Name = "Form1";
             this.Text = "Form1";
             this.Load += new System.EventHandler(this.Form1_Load);
@@ -125,8 +126,8 @@
 
         #endregion
 
-        private System.Windows.Forms.Button BEliminar;
         private System.Windows.Forms.Button BGuardar;
+        private System.Windows.Forms.Button BEliminar;
         private System.Windows.Forms.Label LApellido;
         private System.Windows.Forms.Label LNombre;
         private System.Windows.Forms.TextBox textBox1;
