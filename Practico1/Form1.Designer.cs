@@ -39,23 +39,23 @@
             // 
             // BEliminar
             // 
-            this.BEliminar.AccessibleName = "BEliminar";
-            this.BEliminar.Location = new System.Drawing.Point(163, 135);
+            this.BEliminar.AccessibleName = "BGuardar";
+            this.BEliminar.Location = new System.Drawing.Point(52, 133);
             this.BEliminar.Name = "BEliminar";
             this.BEliminar.Size = new System.Drawing.Size(75, 23);
             this.BEliminar.TabIndex = 0;
-            this.BEliminar.Text = "Eliminar";
+            this.BEliminar.Text = "Guardar";
             this.BEliminar.UseVisualStyleBackColor = true;
             this.BEliminar.Click += new System.EventHandler(this.button1_Click);
             // 
             // BGuardar
             // 
-            this.BGuardar.AccessibleName = "BGuardar";
-            this.BGuardar.Location = new System.Drawing.Point(51, 135);
+            this.BGuardar.AccessibleName = "BEliminar";
+            this.BGuardar.Location = new System.Drawing.Point(163, 133);
             this.BGuardar.Name = "BGuardar";
             this.BGuardar.Size = new System.Drawing.Size(75, 23);
             this.BGuardar.TabIndex = 1;
-            this.BGuardar.Text = "Guardar";
+            this.BGuardar.Text = "Eliminar";
             this.BGuardar.UseVisualStyleBackColor = true;
             // 
             // LApellido
@@ -85,6 +85,7 @@
             this.textBox1.Name = "textBox1";
             this.textBox1.Size = new System.Drawing.Size(100, 22);
             this.textBox1.TabIndex = 4;
+            this.textBox1.TextChanged += new System.EventHandler(this.textBox1_TextChanged);
             // 
             // textBox2
             // 
